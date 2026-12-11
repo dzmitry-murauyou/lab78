@@ -1,0 +1,7 @@
+# Visual Studio / .NET
+.vs/
+.venv/
+**/bin/
+**/obj/
+*.user
+*.suo
